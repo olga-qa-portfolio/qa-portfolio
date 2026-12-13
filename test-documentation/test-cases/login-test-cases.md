@@ -16,7 +16,9 @@ Testing Type: Functional Testing
 User is registered.
 
 **Test Data:**
+
 Username: standard_user
+
 Password: secret_sauce
 
 **Steps:**
@@ -43,7 +45,9 @@ Password: secret_sauce
 User is registered.
 
 **Test Data:**
+
 Username: standard_user
+
 Password: secret_sauce1
 
 **Steps:**
@@ -70,7 +74,9 @@ Password: secret_sauce1
 User is registered.
 
 **Test Data:**
+
 Username: standard_user1
+
 Password: secret_sauce
 
 **Steps:**
@@ -98,7 +104,9 @@ Password: secret_sauce
 - Application is available.
   
 **Test Data:**
+
 Username: (empty)
+
 Password: secret_sauce
 
 **Steps:**
@@ -126,7 +134,9 @@ Password: secret_sauce
 - Application is available.
   
 **Test Data:**
+
 Username: standard_user
+
 Password: (empty)
 
 **Steps:**
@@ -179,7 +189,9 @@ Password: (empty)
 - The locked_out_user test account is available.
 
 **Test Data:**
+
 Username: locked_out_user
+
 Password: secret_sauce
 
 **Steps:**
@@ -205,6 +217,7 @@ User does not log in.
 - Application is available.
 
 **Test Data:**
+
 Password: secret_sauce
 
 **Steps:**
