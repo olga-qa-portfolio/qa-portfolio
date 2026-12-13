@@ -3,7 +3,9 @@
 ## Project Information
 
 Application: SauceDemo
+
 Module: Login
+
 Testing Type: Functional Testing
 
 ## Test Cases
@@ -24,13 +26,15 @@ Password: secret_sauce
 4. Click Login.
 
 **Expected Result:**
-User successfully logs in.
+- User successfully logs in.
+- The inventory page is opened.
+- Products are visible.
 
 **Priority:** High
 
 **Status:** Not Run
 
-
+-------------------------------------
 
 
 ### TC-002 — Login with incorrect password
@@ -49,13 +53,15 @@ Password: secret_sauce1
 4. Click Login.
 
 **Expected Result:**
-User does not log in.
+- User remains on the login page.
+- An appropriate error message is displayed.
+- The inventory page is not opened.
 
 **Priority:** High
 
 **Status:** Not Run
 
-
+-------------------------------------
 
 
 ### TC-003 — Login with incorrect username
@@ -74,21 +80,25 @@ Password: secret_sauce
 4. Click Login.
 
 **Expected Result:**
-User does not log in.
-
+- User remains on the login page.
+- An appropriate error message is displayed.
+- The inventory page is not opened.
+- 
 **Priority:** High
 
 **Status:** Not Run
 
-
+-------------------------------------
 
 
 ### TC-004 — Login with empty username
 
 **Preconditions:**
-User is registered.
-
+- SauceDemo login page is opened.
+- Application is available.
+  
 **Test Data:**
+Username: (empty)
 Password: secret_sauce
 
 **Steps:**
@@ -98,22 +108,26 @@ Password: secret_sauce
 4. Click Login.
 
 **Expected Result:**
-User does not log in.
+- User remains on the login page.
+- An appropriate error message about requiring a username is displayed.
+- The inventory page is not opened.
 
 **Priority:** High
 
 **Status:** Not Run
 
-
+-------------------------------------
 
 
 ### TC-005 — Login with empty password
 
 **Preconditions:**
-User is registered.
-
+- SauceDemo login page is opened.
+- Application is available.
+  
 **Test Data:**
-Username: standard_user1
+Username: standard_user
+Password: (empty)
 
 **Steps:**
 1. Open login page.
@@ -122,19 +136,22 @@ Username: standard_user1
 4. Click Login.
 
 **Expected Result:**
-User does not log in.
+- User remains on the login page.
+- An appropriate error message about requiring a password is displayed.
+- The inventory page is not opened.
 
 **Priority:** High
 
 **Status:** Not Run
 
-
+-------------------------------------
 
 
 ### TC-006 — Login with both fields empty
 
 **Preconditions:**
-User is registered.
+- SauceDemo login page is opened.
+- Application is available.
 
 
 **Steps:**
@@ -144,19 +161,22 @@ User is registered.
 4. Click Login.
 
 **Expected Result:**
-User does not log in.
+- User remains on the login page.
+- An appropriate error message about requiring a username is displayed.
+- The inventory page is not opened.
 
 **Priority:** High
 
 **Status:** Not Run
 
-
+-------------------------------------
 
 
 ### TC-007 — Login with locked-out user
 
 **Preconditions:**
-User is registered.
+- SauceDemo login page is opened.
+- The locked_out_user test account is available.
 
 **Test Data:**
 Username: locked_out_user
@@ -175,13 +195,14 @@ User does not log in.
 
 **Status:** Not Run
 
-
+-------------------------------------
 
 
 ### TC-008 — Password field masks entered characters
 
 **Preconditions:**
-User is registered.
+- SauceDemo login page is opened.
+- Application is available.
 
 **Test Data:**
 Password: secret_sauce
@@ -191,8 +212,9 @@ Password: secret_sauce
 2. Enter password.
 
 **Expected Result:**
-Entered password is not visible.
+- Password characters are masked in the password field.
+- The actual password characters are not displayed in plain text.
 
-**Priority:** High
+**Priority:** Medium
 
 **Status:** Not Run
