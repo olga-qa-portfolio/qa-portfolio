@@ -100,8 +100,13 @@ This repository contains my practical QA projects demonstrating my ability to cr
 qa-portfolio/
 ├── README.md
 ├── test-documentation/
+│   ├── test-cases/
+│   ├── checklists/
+│   └── test-plans/
 ├── bug-reports/
+│   └── screenshots/
 ├── web-testing/
+│   └── saucedemo/
 ├── api-testing/
 ├── sql/
 └── test-reports/
