@@ -87,15 +87,13 @@ Password: secret_sauce
 3. Enter password.
 4. Click Login.
 
-**Expected Result:**
-
+Expected Result:
 - User remains on the login page.
 - An appropriate error message is displayed.
 - The inventory page is not opened.
 
-**Priority:** High
-
-**Status:** Not Run
+Priority: High
+Status: Not Run
 
 -------------------------------------
 
@@ -164,10 +162,12 @@ Username: standard_user
 - SauceDemo login page is opened.
 - Application is available.
 
+  
 Test Data:
 
 Username: (empty)
 Password: (empty)
+
 
 **Steps:**
 1. Open login page.
@@ -209,6 +209,7 @@ Expected Result:
 - User remains on the login page.
 - An error message indicating that the user is locked out is displayed.
 - The inventory page is not opened.
+
 
 **Priority:** High
 
