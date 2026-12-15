@@ -137,8 +137,6 @@ Password: secret_sauce
 
 Username: standard_user
 
-Password: (empty)
-
 **Steps:**
 1. Open login page.
 2. Enter username.
