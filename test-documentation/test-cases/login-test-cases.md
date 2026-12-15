@@ -61,6 +61,8 @@ Password: secret_sauce1
 - An appropriate error message is displayed.
 - The inventory page is not opened.
 
+
+
 **Priority:** High
 
 **Status:** Not Run
@@ -203,7 +205,7 @@ Password: secret_sauce
 3. Enter password.
 4. Click Login.
 
-**Expected Result:**
+Expected Result:
 - User remains on the login page.
 - An error message indicating that the user is locked out is displayed.
 - The inventory page is not opened.
