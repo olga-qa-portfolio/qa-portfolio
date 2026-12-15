@@ -87,13 +87,16 @@ Password: secret_sauce
 3. Enter password.
 4. Click Login.
 
+   
 Expected Result:
 - User remains on the login page.
 - An appropriate error message is displayed.
 - The inventory page is not opened.
 
+
 Priority: High
 Status: Not Run
+
 
 -------------------------------------
 
@@ -204,6 +207,7 @@ Password: secret_sauce
 2. Enter username.
 3. Enter password.
 4. Click Login.
+
 
 Expected Result:
 - User remains on the login page.
