@@ -75,17 +75,18 @@ User is registered.
 
 **Test Data:**
 
-Username: standard_user1
+Username: standard_user1 (Non-existent username)
 
 Password: secret_sauce
 
 **Steps:**
 1. Open login page.
-2. Enter username for non-existing user.
+2. Enter username. 
 3. Enter password.
 4. Click Login.
 
 **Expected Result:**
+
 - User remains on the login page.
 - An appropriate error message is displayed.
 - The inventory page is not opened.
@@ -161,10 +162,9 @@ Username: standard_user
 - SauceDemo login page is opened.
 - Application is available.
 
-**Test Data:**
+Test Data:
 
 Username: (empty)
-
 Password: (empty)
 
 **Steps:**
@@ -206,7 +206,7 @@ Password: secret_sauce
 **Expected Result:**
 - User remains on the login page.
 - An error message indicating that the user is locked out is displayed.
-- Inventory page is not opened.
+- The inventory page is not opened.
 
 **Priority:** High
 
