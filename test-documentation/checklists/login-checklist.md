@@ -28,13 +28,13 @@
 | CHK-007 | Enter text into the username field | Text can be entered | Pass |
 | CHK-008 | Enter text into the password field | Text can be entered | Pass |
 | CHK-009 | Verify password masking | Password characters are masked | Pass |
-| CHK-010 | Login with valid credentials | User is redirected to the inventory page | Not Run |
-| CHK-011 | Login with an incorrect username | Error message is displayed | Not Run |
-| CHK-012 | Login with an incorrect password | Error message is displayed | Not Run |
-| CHK-013 | Login with an empty username | Validation error is displayed | Not Run |
-| CHK-014 | Login with an empty password | Validation error is displayed | Not Run |
-| CHK-015 | Login with both fields empty | Validation error is displayed | Not Run |
-| CHK-016 | Login with a locked-out user | Locked-out account error is displayed | Not Run |
+| CHK-010 | Login with valid credentials | User is redirected to the inventory page | Pass |
+| CHK-011 | Login with an incorrect username | Error message is displayed | Pass |
+| CHK-012 | Login with an incorrect password | Error message is displayed | Pass |
+| CHK-013 | Login with an empty username | Validation error is displayed | Pass |
+| CHK-014 | Login with an empty password | Validation error is displayed | Pass |
+| CHK-015 | Login with both fields empty | Validation error is displayed | Pass |
+| CHK-016 | Login with a locked-out user | Locked-out account error is displayed | Pass |
 | CHK-017 | Verify error message visibility | Error message is clearly visible | Not Run |
 | CHK-018 | Verify error message close button | Error message can be dismissed | Not Run |
 | CHK-019 | Submit the form using the Enter key | Login form is submitted | Not Run |
@@ -48,10 +48,10 @@
 ## Execution Summary
 
 - **Total checks:** 25
-- **Passed:** 9
+- **Passed:** 16
 - **Failed:** 0
 - **Blocked:** 0
-- **Not Run:** 16
+- **Not Run:** 9
 
 ## Notes
 
