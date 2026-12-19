@@ -37,6 +37,12 @@ The application should prevent checkout with an empty shopping cart. The user sh
 The application allows the user to proceed through all checkout steps and successfully place an order with an empty shopping cart.
 
 **Attachments:**
-- Screenshot: Add screenshots of the empty cart, Checkout Overview and order confirmation.
+- Screenshots:
+  
+[BUG-002-empty-cart.png](screenshots/BUG-002-empty-cart.png)
+  
+[BUG-002-checkout-overview.png](screenshots/BUG-002-checkout-overview.png)
+
+[BUG-002-order-confirmation.png](screenshots/BUG-002-order-confirmation.png)
 
 **Status:** New
