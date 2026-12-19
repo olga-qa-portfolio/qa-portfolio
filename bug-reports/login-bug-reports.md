@@ -70,8 +70,9 @@ The same dog image is displayed for multiple products instead of their correspon
 After logging in as `standard_user`, product images correspond to the correct products.
 
 **Attachments:**
-- Screenshot: `BUG-001-product-images.png`
+- Screenshot: [BUG-001-product-images.png](screenshots/BUG-001-product-images.png)
 
+  
 **Status:** New
 
 ---
