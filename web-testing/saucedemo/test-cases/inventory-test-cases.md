@@ -132,14 +132,86 @@ The cart counter displays 1.
 
 **Status:** Pass
 
+
+
+
+
 ---
 
-## Execution Summary
+## Product Sorting — Test Cases
+
+### Preconditions
+
+1. User is logged in as `standard_user`.
+2. The Products page is displayed.
+3. All six products are visible.
+
+### TC-SORT-001: Sort products by Name (A to Z)
+
+**Steps:**
+1. Open the sorting dropdown.
+2. Select `Name (A to Z)`.
+3. Check the order of product names.
+
+**Expected Result:**
+
+Products are displayed in alphabetical order from A to Z.
+
+**Status:** Pass
+
+---
+
+### TC-SORT-002: Sort products by Name (Z to A)
+
+**Steps:**
+1. Open the sorting dropdown.
+2. Select `Name (Z to A)`.
+3. Check the order of product names.
+
+**Expected Result:**
+
+Products are displayed in reverse alphabetical order from Z to A.
+
+**Status:** Pass
+
+---
+
+### TC-SORT-003: Sort products by Price (low to high)
+
+**Steps:**
+1. Open the sorting dropdown.
+2. Select `Price (low to high)`.
+3. Check the order of product prices.
+
+**Expected Result:**
+
+Products are displayed from the lowest price to the highest price.
+
+**Status:** Pass
+
+---
+
+### TC-SORT-004: Sort products by Price (high to low)
+
+**Steps:**
+1. Open the sorting dropdown.
+2. Select `Price (high to low)`.
+3. Check the order of product prices.
+
+**Expected Result:**
+
+Products are displayed from the highest price to the lowest price.
+
+**Status:** Pass
+
+---
+
+## Updated Execution Summary
 
 | Metric | Result |
 |---|---:|
-| Total Test Cases | 8 |
-| Passed | 8 |
+| Total Test Cases | 12 |
+| Passed | 12 |
 | Failed | 0 |
 | Blocked | 0 |
 | Not Run | 0 |
