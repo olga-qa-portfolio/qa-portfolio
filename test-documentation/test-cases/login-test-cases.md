@@ -94,8 +94,9 @@ Expected Result:
 - The inventory page is not opened.
 
 
-Priority: High
-Status: Not Run
+**Priority:** High
+
+**Status:** Not Run
 
 
 -------------------------------------
@@ -141,6 +142,8 @@ Password: secret_sauce
 
 Username: standard_user
 
+Password: (empty) 
+
 **Steps:**
 1. Open login page.
 2. Enter username.
@@ -166,9 +169,10 @@ Username: standard_user
 - Application is available.
 
   
-Test Data:
+**Test Data:**
 
 Username: (empty)
+
 Password: (empty)
 
 
@@ -204,7 +208,7 @@ Password: secret_sauce
 
 **Steps:**
 1. Open login page.
-2. Enter username.
+2. Enter username for a locked out user.
 3. Enter password.
 4. Click Login.
 
@@ -229,6 +233,8 @@ Expected Result:
 - Application is available.
 
 **Test Data:**
+
+Username: (empty)
 
 Password: secret_sauce
 
