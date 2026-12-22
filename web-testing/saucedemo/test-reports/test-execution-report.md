@@ -110,9 +110,9 @@ Further testing and defect retesting are recommended.
 
 ## 7. Attachments
 
-- Test Cases: `test-cases/`
-- Bug Reports: `../../../bug-reports/`
-- Screenshots: `../../../bug-reports/screenshots/`
+- Test Cases: [test-cases](https://github.com/olga-qa-portfolio/qa-portfolio/tree/main/web-testing/saucedemo/test-cases)
+- Bug Reports: [bug-reports](https://github.com/olga-qa-portfolio/qa-portfolio/tree/main/bug-reports)
+- Screenshots: [bug-reports/screenshots/](https://github.com/olga-qa-portfolio/qa-portfolio/tree/main/bug-reports/screenshots)
 
 ---
 
