@@ -117,12 +117,42 @@ The user is redirected to the Your Cart page. Previously added products remain i
 
 ---
 
+### TC-CH-007 — Complete checkout process (End-to-End)
+
+**Preconditions:**
+- User is logged in as `standard_user`.
+- Products are available in the inventory.
+
+**Steps:**
+1. Add one product to the cart.
+2. Open the shopping cart.
+3. Click Checkout.
+4. Fill in First Name, Last Name and Postal Code.
+5. Click Continue.
+6. Verify product information and order summary on the Checkout: Overview page.
+7. Click Finish.
+8. Verify the Checkout: Complete! confirmation page.
+9. Click Back Home.
+
+**Expected Result:**
+- The selected product is displayed correctly in the order summary.
+- Item total, Tax and Total are displayed.
+- The order is successfully completed.
+- The Checkout: Complete! page is displayed.
+- Clicking Back Home returns the user to the inventory page.
+
+**Actual Result:** The checkout process was completed successfully.
+
+**Status:** Pass
+
+---
+
 ## Execution Summary
 
 | Metric | Result |
 |---|---:|
-| Total Test Cases | 6 |
-| Passed | 6 |
+| Total Test Cases | 7 |
+| Passed | 7 |
 | Failed | 0 |
 | Blocked | 0 |
 | Not Run | 0 |
