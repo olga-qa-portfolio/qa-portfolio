@@ -21,9 +21,11 @@
 **Steps:**
 1. Execute `SELECT COUNT(*) FROM users;`.
 
-**Expected Result:** The query returns 5 records count.
+**Expected Result:**  The query returns a total count of 5 users.
 
-**Actual Result:** 5 records.
+**Actual Result:** 5 users found.
+
+
 
 **Status:** Passed
 
@@ -123,7 +125,16 @@
 ### TC-SQL-009 — Verify users count by city / Подсчёт пользователей по городам
 
 **Steps:**
-1. Execute a query using `GROUP BY city` and `COUNT(*)`.
+1. Execute a query using
+   
+  SELECT city, COUNT(*) AS users_count
+
+  FROM users
+  
+  GROUP BY city
+  
+  ORDER BY users_count DESC;
+  
 
 **Expected Result:** The query returns the number of users in each city.
 
@@ -136,7 +147,16 @@
 ### TC-SQL-010 — Verify filtering grouped results / Фильтрация групп
 
 **Steps:**
-1. Execute a query using `GROUP BY city` and `HAVING COUNT(*) > 1`.
+1. Execute a query using
+
+SELECT city, COUNT(*) AS users_count
+
+FROM users
+
+GROUP BY city
+
+HAVING COUNT(*) > 1;
+
 
 **Expected Result:** Only cities with more than one user are returned.
 
@@ -177,7 +197,16 @@
 
 **Steps:**
 1. Group users by email.
-2. Filter groups using HAVING COUNT(*) > 1.
+2. Filter groups using 
+
+SELECT email, COUNT(*) AS duplicates_count
+
+FROM users
+
+GROUP BY email
+
+HAVING COUNT(*) > 1;
+
 
 **Expected Result:** No duplicate emails are found.
 
@@ -203,8 +232,22 @@
 ### TC-SQL-015 — Verify order amount and status / Проверка суммы и статуса заказа
 
 **Steps:**
-1. Execute a query checking `amount <= 0`.
-2. Execute a query checking statuses outside Completed, Pending and Cancelled.
+1. Execute a query checking `amount <= 0`:
+
+SELECT *
+
+FROM orders
+
+WHERE amount <= 0;
+
+2. Execute a query checking statuses outside Completed, Pending and Cancelled:
+
+SELECT *
+
+FROM orders
+
+WHERE status NOT IN ('Completed', 'Pending', 'Cancelled');
+
 
 **Expected Result:** No orders with invalid amounts or statuses are found.
 
