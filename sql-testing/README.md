@@ -91,4 +91,6 @@ All 15 executed test cases passed successfully.
 
 ## Conclusion / Заключение
 
-This project demonstrates practical experience in SQL
+This project demonstrates practical experience in SQL queries, data validation, aggregation, and relational database testing.
+
+Проект демонстрирует практические навыки работы с SQL, проверки качества данных, агрегации и тестирования связей между таблицами.
